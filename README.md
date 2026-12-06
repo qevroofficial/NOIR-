@@ -1,26 +1,27 @@
-# NOIRÉ — The Art of Presence
+# NOIRÉ — Elegance in Every Detail
 
-A bespoke, multi-page luxury niche perfumery concept website. Built from scratch with semantic HTML, custom CSS, and vanilla JavaScript — no copied template, framework, or UI kit.
+An independent contemporary luxury fashion-house concept built with semantic HTML, custom CSS and vanilla JavaScript.
 
 ## Pages
-- Home — cinematic campaign hero, brand philosophy, featured collection, editorial and newsletter sections
-- Fragrances — product grid, category filtering and price sorting
-- Product detail — product storytelling, size selection, quantity controls and add-to-bag
-- Our House — brand story and principles
-- Journal — editorial concept stories
-- Contact — responsive enquiry form UI
-- Bag — persistent demo cart, quantity controls and order summary
+- Home — campaign-led editorial landing page
+- Collection — category filtering, search and price sorting
+- Product — product details, size selection, quantity and add-to-bag
+- Bag — persistent demo cart and subtotal
+- Lookbook — responsive editorial gallery with accessible lightbox
+- Our House — brand philosophy and creative vision
+- Journal — editorial stories
+- Contact — validated demonstration form and FAQ
 
 ## Run locally
-Open `index.html` in a browser, or serve the folder with any static file server.
+Open `index.html` in a browser or serve the repository root with any static HTTP server. No build step or package installation is required.
 
-## Deploy
-This is a static site. Import the repository into Netlify or Vercel and use the repository root as the publish directory. No build command is required. GitHub Pages can also serve the root directory.
+## GitHub Pages
+The repository includes a GitHub Actions workflow that publishes the root directory to GitHub Pages on pushes to `main`. Enable Pages in repository Settings and select **GitHub Actions** as the build and deployment source if it is not already selected.
 
-## Notes
-NOIRÉ is a self-initiated portfolio concept, not a real operating fragrance retailer. Product names, descriptions and prices are illustrative. Cart, newsletter and contact interactions are front-end demonstrations only; there is no payment processor, backend, email delivery, or real fulfilment. Product imagery and web fonts load from external providers and require an internet connection.
+## Functionality and limitations
+The collection, category filters, search, sorting, product size selection, wishlist, cart persistence and quantity controls run in the browser. Contact and newsletter forms provide client-side validation and demo feedback only. Checkout is not connected to a payment processor. No real orders, messages, fulfilment or email subscriptions are processed. Product names, descriptions and prices are illustrative concept content; fabric composition and origin claims are intentionally omitted unless verified.
 
-## Brand direction
-Midnight black · Champagne gold · Warm ivory
-Cormorant Garamond · DM Sans
-Tagline: THE ART OF PRESENCE.
+## Design system
+Midnight Black `#101010` · Obsidian `#191919` · Warm Ivory `#F1EEE8` · Stone Grey `#A7A39C` · Muted Champagne `#B8A17C`
+
+Playfair Display · DM Sans · fluid responsive layouts · reduced-motion support.
